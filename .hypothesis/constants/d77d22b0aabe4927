@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\New folder\janitor\digital_janitor.py
+# hypothesis_version: 6.148.3
+
+['%Y-%m-%d %H:%M:%S', '--path', '--watch', 'Downloads', 'Mode: One-time scan', '__main__', 'store_true']

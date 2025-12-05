@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\New folder\janitor\src\file_categorizer.py
+# hypothesis_version: 6.148.3
+
+['.7z', '.dmg', '.docx', '.exe', '.gif', '.iso', '.jpg', '.mov', '.mp3', '.mp4', '.msi', '.pdf', '.pkg', '.png', '.pptx', '.rar', '.svg', '.tar', '.txt', '.wav', '.xlsx', '.zip', 'Archives', 'Documents', 'Images', 'Installers', 'Media', 'Unknown', 'archives', 'documents', 'images', 'installers', 'media', 'unknown']
